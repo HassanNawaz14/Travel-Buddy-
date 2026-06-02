@@ -4,3 +4,13 @@ dist/
 .env.local
 .DS_Store
 *.log
+server/node_modules/
+server/.env
+
+docs/
+
+# Temporary files
+.~lock.*
+*.rar
+*.cjs
+vite.config.js.timestamp-*.mjs
